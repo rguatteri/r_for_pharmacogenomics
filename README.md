@@ -26,12 +26,12 @@ Clinical data and results are **not** included in this repository. Only scripts 
 
 | Script | README | Description |
 |--------------------|--------------------|--------------------------------|
-| [`gt_freq.R`](gt_freq.R) | [`README_gt_freq.md`](README_gt_freq.md) | Computes per-variant genotype counts and frequencies across all individuals from the body of a gVCF file, with three output modes for handling non-standard genotype values |
-| [`coverage_analysis_preprocessing.R`](coverage_analysis_preprocessing.R) | [`README_coverage_analysis_preprocessing.md`](README_coverage_analysis_preprocessing.md) | Prepares input files for a coverage assessment on exonic and genomic regions harboring pharmacogenetic variants within WES and WGS cohorts |
-| [`coverage_analysis.R`](coverage_analysis.R) | [`README_coverage_analysis.md`](README_coverage_analysis.md) | Visualizes mean coverage distribution via heatmaps and determines how many samples fail to meet quality thresholds (\>30X for WES, \>20X for WGS) |
-| [`knn.R`](knn.R) | [`README_knn.md`](README_knn.md) | Predicts superpopulation assignment using KNN with cross-validation via the `caret` package, including model retraining on the full dataset |
-| [`knn_easy.R`](knn_easy.R) | [`README_knn_easy.md`](README_knn_easy.md) | Simplified version of `knn.R` using the `class` package for KNN classification, with manual hyperparameter tuning |
-| [`kmeans.R`](kmeans.R) | [`README_kmeans.md`](README_kmeans.md) | Attempted superpopulation assignment via K-means clustering (\~80.7% accuracy vs \>99% with KNN — ultimately not the most appropriate method) |
+| [`gt_freq.R`](gt_freq/gt_freq.R) | [`README.md`](gt_freq/README.md) | Computes per-variant genotype counts and frequencies across all individuals from the body of a gVCF file, with three output modes for handling non-standard genotype values |
+| [`coverage_analysis_preprocessing.R`](coverage_analysis_preprocessing/coverage_analysis_preprocessing.R) | [`README.md`](coverage_analysis_preprocessing/README.md) | Prepares input files for a coverage assessment on exonic and genomic regions harboring pharmacogenetic variants within WES and WGS cohorts |
+| [`coverage_analysis.R`](coverage_analysis/coverage_analysis.R) | [`README.md`](coverage_analysis/README.md) | Visualizes mean coverage distribution via heatmaps and determines how many samples fail to meet quality thresholds (\>30X for WES, \>20X for WGS) |
+| [`knn.R`](knn/knn.R) | [`README.md`](knn/README.md) | Predicts superpopulation assignment using KNN with cross-validation via the `caret` package, including model retraining on the full dataset |
+| [`knn_easy.R`](knn_easy/knn_easy.R) | [`README.md`](knn_easy/README.md) | Simplified version of `knn.R` using the `class` package for KNN classification, with manual hyperparameter tuning |
+| [`kmeans.R`](kmeans/kmeans.R) | [`README.md`](kmeans/README.md) | Attempted superpopulation assignment via K-means clustering (\~80.7% accuracy vs \>99% with KNN — ultimately not the most appropriate method) |
 
 ## Dependencies
 
