@@ -6,6 +6,8 @@ This repository contains R scripts I personally created and worked on during my 
 
 The internship project focused on establishing pharmacogenomic variants across approximately 2,000 human genomes. The scripts cover several analytical steps, including genotype frequency computation, sequencing coverage assessment, and population stratification via machine learning methods (K-Nearest Neighbors and K-means clustering).
 
+> ⚠️ **Results Currently Unavailable** The results produced by the scripts listed in this repository are currently not publicly available: following a request from the laboratory, I have been asked to wait on sharing them until it is determined whether this work will be part of a scientific publication. I will update this repository accordingly once the situation is resolved; in the meantime, this repository is shared to document the scope and structure of the project.
+
 > **Note:** These are not the only scripts used during the internship. This repository only includes scripts that I personally wrote and developed; scripts produced by other team members are not shared here.
 
 ## Background
